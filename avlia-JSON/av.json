@@ -1,0 +1,84 @@
+[
+
+{
+ "nome" : "joao",
+ "idade": "16",
+ "naionalidade": "brasil",
+ "genero" : "masculino"
+
+},
+
+
+{
+
+
+
+ "nome" : "gabi",
+ "idade": "19",
+ "naionalidade": "reino unido",
+ "genero" : "feminino"
+
+
+
+
+
+
+
+},
+
+    {
+ 
+ "nome" : "julio",
+ "idade": "23",
+ "naionalidade": "alemanha",
+ "genero" : "masculino"
+
+
+
+
+    },
+
+
+    {
+
+
+ "nome" : "larissa",
+ "idade": "31",
+ "naionalidade": "ucrania",
+ "genero" : "feminino"
+
+
+    },
+
+ {
+
+ "nome" : "mohamed",
+ "idade": "12",
+ "naionalidade": "libano",
+ "genero" : "masculino"
+
+
+
+
+
+
+
+
+
+ }
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+]
