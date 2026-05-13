@@ -1,18 +1,37 @@
-function cafezes(){
-    fetch('av.json')
-    .then(response => response.json())
-    .then(ddd =>{
-        tablet = document.getElementById('indo');
+async function cafe(){
+    const destino = document.getElementById('destino');
 
-        ddd.forEach(pessoinha =>{
-            let linha = document.createElement('tr');
+    try{
+            const response = await fetch('dados.json');
 
-             linha.innerHTML =
-             "<td>" + pessoinha.nome + "</td>" +
-             "<td>" + pessoinha.idade + "</td>" +
-             "<td>" + pessoinha.naionalidade + "</td>"+
-             "<td>" + pessoinha.genero + "</td>";
-        tablet.appendChild(linha);
-        });
-    })
+            if (!response.ok) throw new Error ('Falha ao carregar dados');
+            const cafes = await response.json();
+
+            destino.innerHTML = '';
+
+            cafes.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'card';
+
+                card.innerHTML = `
+                <td> ${pessoinha.genero}</td> 
+                 <td> ${pessoinha.genero}</td>   
+                 <td> ${pessoinha.genero} </td>        
+                 <td> ${pessoinha.genero}</td>
+                 <td>     <button>sla</button> </td>
+            `;
+
+                card.querySelector('h3').textContent = item.nome;
+                card.querySelector('p').textContent = item.descricao;
+
+                destino.appendChild(card);
+               
+            });
+    }   catch (error) {
+            console.error('Erro na equisição:', error);
+            destino.innerHTML = `<p>Desculpe, não foi possivel carregar as informações no momento.</p>`;
+    }
+
+       
+
 }
